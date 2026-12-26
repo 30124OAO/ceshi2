@@ -1,0 +1,4 @@
+{
+  "CARD-MASTER-30124OAO": { "client": "*", "exp": 0, "ban": false, "note": "作者主卡，不绑设备" },
+  "CARD-0001": { "client": "", "exp": 0, "ban": false, "note": "买家卡：把 client 填成买家的设备ID" }
+}
